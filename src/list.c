@@ -68,3 +68,45 @@ int List_First(List* list)
   }
   return list->items[0];
 }
+
+int List_Last(List* list)
+{
+  if(list->count == 0)
+  {
+    printf("Lista está vazia");
+    return 0;
+  }
+  
+ return list->items[list->count - 1];
+}
+
+bool List_Any(List* list)
+{
+  return list->count > 0;
+}
+
+int List_Count(List* list)
+{
+  return list->count;
+}
+
+int List_FirstOrDefault(List* list,int value)
+{
+  if(list->count == 0)
+  {
+    printf("Lista está vazia");
+    return 0;
+  }
+  
+  for(int i = 0; i < list->count; i++)
+  {
+    if(list->items[i] == value)
+    {
+  	return value;
+    }
+  } 
+
+  return 0;
+
+ }
+ 

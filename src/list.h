@@ -1,4 +1,4 @@
-#ifndef LIST_h
+#ifndef LIST_H
 #define LIST_H
 
 #include <stdlib.h>
@@ -22,6 +22,16 @@ int List_Get(List* list, size_t index);
 List List_Where(List* list,Predicate predicate);
 
 int List_First(List* list);
+
+int List_Last(List* list);
+
+bool List_Any(List* list);
+
+int List_Count(List* list);
+
+int List_FirstOrDefault(List* list, int value);
+
+
 
 #endif
 
